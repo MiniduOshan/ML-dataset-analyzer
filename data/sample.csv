@@ -1,0 +1,9 @@
+name,age,salary,department
+John,25,45000,IT
+Sarah,30,55000,HR
+David,28,50000,IT
+Emma,35,65000,Finance
+Michael,40,75000,IT
+Anna,,48000,HR
+Peter,32,,Finance
+James,29,52000,IT
